@@ -9,7 +9,6 @@ lerna-debug.log*
 
 node_modules
 dist
-temp_auto_push.bat
 dist-ssr
 *.local
 
@@ -22,5 +21,6 @@ dist-ssr
 *.sln
 *.sw?
 .gitignore
-temp_interactive_push.bat
-branch_structure.json
+
+# env files
+config.bat
